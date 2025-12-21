@@ -1,8 +1,8 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
+title: Bedrock Research
+description: A Wiki page with all the researches for the GDK and UWP versions of UWP.
 theme: just-the-docs
 
-url: https://just-the-docs.github.io
+url: https://osaxely.github.io/bedrock-research
 
 aux_links:
   Template Repository: https://github.com/just-the-docs/just-the-docs-template
